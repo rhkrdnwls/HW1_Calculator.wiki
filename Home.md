@@ -39,6 +39,8 @@ The server response is a single line, separated by |
 public static String buildResponse(int statusCode, String semanticTag, String bodyMessage) {
     return statusCode + "|" + semanticTag + "|" + bodyMessage; // 응답 프로토콜 정의
 }
+
+buildResponse(405, "UNSPPORTED_OP", "unsupported operation (" + opcode + ")");
 ```
 
 ## configuration 
